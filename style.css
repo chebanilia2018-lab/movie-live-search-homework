@@ -1,0 +1,70 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #eef5fb;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#movies {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+    gap: 12px; 
+}
+
+.movie-card {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+    text-align: center; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); 
+}
+
+
+.movie-card img {
+    width: 100%;
+    height: 250px; 
+    object-fit: cover; 
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+.error, #message {
+    color: red;
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.hidden {
+    display: none;
+}
+
+#loader {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #ccc;
+    border-top-color: #0077ff; 
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
